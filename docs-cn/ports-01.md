@@ -1,4 +1,4 @@
-# ComfyUI-Image-Filters · 接线图册
+# Image Filters · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ConditioningSubtract`　·　菜单 `Image-Filters/conditioning`
 
-```mermaid
-flowchart LR
-    N["ConditioningSubtract"]
-    A["cond_orig · CONDITIONING<br/>cond_subtract · CONDITIONING<br/>subtract_strength · FLOAT"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ConditioningSubtract · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,17 +36,7 @@ flowchart LR
 
 工作流标识 `InpaintConditionApply`　·　菜单 `Image-Filters/conditioning`
 
-```mermaid
-flowchart LR
-    N["Inpaint Condition Apply"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>inpaint_condition · INPAINT_CONDITION<br/>noise_mask · BOOLEAN"] -->|必填| N
-    B["latents_optional · LATENT"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Inpaint Condition Apply · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -73,15 +55,7 @@ flowchart LR
 
 工作流标识 `InpaintConditionEncode`　·　菜单 `Image-Filters/conditioning`
 
-```mermaid
-flowchart LR
-    N["Inpaint Condition Encode"]
-    A["vae · VAE<br/>pixels · IMAGE<br/>mask · MASK"] -->|必填| N
-    N -->|输出| Z["inpaint_condition · INPAINT_CONDITION"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Inpaint Condition Encode · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -96,15 +70,7 @@ flowchart LR
 
 工作流标识 `InstructPixToPixConditioningAdvanced`　·　菜单 `Image-Filters/conditioning`
 
-```mermaid
-flowchart LR
-    N["IP2P Conditioning Advanced"]
-    A["positive · CONDITIONING<br/>negative · CONDITIONING<br/>new · LATENT<br/>new_scale · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["cond1 · CONDITIONING<br/>cond2 · CONDITIONING<br/>negative · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IP2P Conditioning Advanced · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -125,15 +91,7 @@ flowchart LR
 
 工作流标识 `AdainImage`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["AdaIN (Image)"]
-    A["images · IMAGE<br/>reference · IMAGE<br/>factor · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![AdaIN (Image) · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -148,15 +106,7 @@ flowchart LR
 
 工作流标识 `AlphaClean`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Alpha Clean (DEPRECATED  use MaskClean)"]
-    A["images · IMAGE<br/>radius · INT<br/>fill_holes · INT<br/>white_threshold · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Alpha Clean (DEPRECATED, use MaskClean) · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -173,15 +123,7 @@ flowchart LR
 
 工作流标识 `AlphaMatte`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Alpha Matte (DEPRECATED  use ImageMatting)"]
-    A["images · IMAGE<br/>alpha_trimap · IMAGE<br/>preblur · INT<br/>blackpoint · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["alpha · IMAGE<br/>fg · IMAGE<br/>bg · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Alpha Matte (DEPRECATED, use ImageMatting) · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -202,15 +144,7 @@ flowchart LR
 
 工作流标识 `BatchAlign`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Batch Align (RAFT)"]
-    A["images · IMAGE<br/>ref_frame · INT<br/>direction · COMBO<br/>blur · INT"] -->|必填| N
-    N -->|输出| Z["aligned · IMAGE<br/>flow · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Batch Align (RAFT) · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -227,15 +161,7 @@ flowchart LR
 
 工作流标识 `BatchAverageImage`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Batch Average Image"]
-    A["images · IMAGE<br/>operation · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Batch Average Image · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -249,15 +175,7 @@ flowchart LR
 
 工作流标识 `BatchNormalizeImage`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Batch Normalize (Image)"]
-    A["images · IMAGE<br/>factor · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Batch Normalize (Image) · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

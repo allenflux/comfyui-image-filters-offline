@@ -1,4 +1,4 @@
-# ComfyUI-Image-Filters · 接线图册
+# Image Filters · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `PoissonNoise`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Poisson Noise Image"]
-    A["image · IMAGE<br/>gain · FLOAT<br/>gain_r · FLOAT<br/>gain_g · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Poisson Noise Image · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,15 +40,7 @@ flowchart LR
 
 工作流标识 `RelightSimple`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Relight (Simple)"]
-    A["image · IMAGE<br/>normals · IMAGE<br/>x · FLOAT<br/>y · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Relight (Simple) · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -74,15 +58,7 @@ flowchart LR
 
 工作流标识 `RemapRange`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Remap Range"]
-    A["image · IMAGE<br/>blackpoint · FLOAT<br/>whitepoint · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Remap Range · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -97,15 +73,7 @@ flowchart LR
 
 工作流标识 `RestoreDetail`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Restore Detail"]
-    A["images · IMAGE<br/>detail · IMAGE<br/>mode · COMBO<br/>blur_type · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Restore Detail · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -123,15 +91,7 @@ flowchart LR
 
 工作流标识 `ShuffleChannels`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Shuffle Channels"]
-    A["image · IMAGE<br/>red · COMBO<br/>green · COMBO<br/>blue · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Shuffle Channels · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -148,15 +108,7 @@ flowchart LR
 
 工作流标识 `Tonemap`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Tonemap"]
-    A["images · IMAGE<br/>input_mode · COMBO<br/>output_mode · COMBO<br/>tonemap_scale · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Tonemap · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -172,15 +124,7 @@ flowchart LR
 
 工作流标识 `UnTonemap`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["UnTonemap"]
-    A["images · IMAGE<br/>input_mode · COMBO<br/>output_mode · COMBO<br/>tonemap_scale · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![UnTonemap · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -196,17 +140,7 @@ flowchart LR
 
 工作流标识 `ExtractNFrames`　·　菜单 `Image-Filters/image/frames`
 
-```mermaid
-flowchart LR
-    N["Extract N Frames"]
-    A["frames · INT"] -->|必填| N
-    B["images · IMAGE<br/>masks · MASK"] -->|可选| N
-    N -->|输出| Z["index_list · LIST<br/>images · IMAGE<br/>masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Extract N Frames · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -223,17 +157,7 @@ flowchart LR
 
 工作流标识 `MergeFramesByIndex`　·　菜单 `Image-Filters/image/frames`
 
-```mermaid
-flowchart LR
-    N["Merge Frames By Index"]
-    A["index_list · LIST<br/>orig_images · IMAGE<br/>images · IMAGE"] -->|必填| N
-    B["orig_masks · MASK<br/>masks · MASK"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>masks · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Merge Frames By Index · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -251,15 +175,7 @@ flowchart LR
 
 工作流标识 `BatchAverageUnJittered`　·　菜单 `Image-Filters/image/jitter`
 
-```mermaid
-flowchart LR
-    N["Batch Average Un-Jittered"]
-    A["images · IMAGE<br/>operation · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Batch Average Un-Jittered · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

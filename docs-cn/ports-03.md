@@ -1,4 +1,4 @@
-# ComfyUI-Image-Filters · 接线图册
+# Image Filters · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `FrequencyCombine`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Frequency Combine"]
-    A["high_frequency · IMAGE<br/>low_frequency · IMAGE<br/>mode · COMBO<br/>eps · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Frequency Combine · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -45,15 +37,7 @@ flowchart LR
 
 工作流标识 `FrequencySeparate`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Frequency Separate"]
-    A["original · IMAGE<br/>low_frequency · IMAGE<br/>mode · COMBO<br/>eps · FLOAT"] -->|必填| N
-    N -->|输出| Z["high_frequency · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Frequency Separate · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,17 +53,7 @@ flowchart LR
 
 工作流标识 `GameOfLife`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Game Of Life"]
-    A["width · INT<br/>height · INT<br/>cell_size · INT<br/>seed · INT<br/>另有 2 项"] -->|必填| N
-    B["optional_start · MASK"] -->|可选| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK<br/>off · MASK<br/>on · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Game Of Life · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -101,15 +75,7 @@ flowchart LR
 
 工作流标识 `GuidedFilterImage`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Guided Filter Image"]
-    A["images · IMAGE<br/>guide · IMAGE<br/>size · INT<br/>sigma · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Guided Filter Image · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -125,15 +91,7 @@ flowchart LR
 
 工作流标识 `ImageConstantHSV`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Image Constant Color (HSV)"]
-    A["width · INT<br/>height · INT<br/>batch_size · INT<br/>hue · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Constant Color (HSV) · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -151,15 +109,7 @@ flowchart LR
 
 工作流标识 `ImageConstant`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Image Constant Color (RGB)"]
-    A["width · INT<br/>height · INT<br/>batch_size · INT<br/>red · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Constant Color (RGB) · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,15 +127,7 @@ flowchart LR
 
 工作流标识 `ImageMatting`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Image Matting"]
-    A["images · IMAGE<br/>trimap · MASK<br/>preblur · INT<br/>blackpoint · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["matte · MASK<br/>fg · IMAGE<br/>bg · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Matting · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -206,15 +148,7 @@ flowchart LR
 
 工作流标识 `Keyer`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Keyer"]
-    A["images · IMAGE<br/>operation · COMBO<br/>low · FLOAT<br/>high · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>alpha · IMAGE<br/>mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Keyer · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -234,15 +168,7 @@ flowchart LR
 
 工作流标识 `MedianFilterImage`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Median Filter Image"]
-    A["images · IMAGE<br/>size · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Median Filter Image · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -256,15 +182,7 @@ flowchart LR
 
 工作流标识 `NormalMapSimple`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Normal Map (Simple)"]
-    A["images · IMAGE<br/>scale_XY · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Normal Map (Simple) · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

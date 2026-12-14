@@ -1,4 +1,4 @@
-# ComfyUI-Image-Filters · 接线图册
+# Image Filters · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `BetterFilmGrain`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Better Film Grain"]
-    A["image · IMAGE<br/>scale · FLOAT<br/>strength · FLOAT<br/>saturation · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Better Film Grain · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,15 +39,7 @@ flowchart LR
 
 工作流标识 `BilateralFilterImage`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Bilateral Filter Image"]
-    A["images · IMAGE<br/>size · INT<br/>sigma_color · FLOAT<br/>sigma_space · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Bilateral Filter Image · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -71,15 +55,7 @@ flowchart LR
 
 工作流标识 `BlurImageFast`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Blur Image (Fast)"]
-    A["images · IMAGE<br/>radius_x · INT<br/>radius_y · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Blur Image (Fast) · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -94,15 +70,7 @@ flowchart LR
 
 工作流标识 `ClampImage`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Clamp Image"]
-    A["image · IMAGE<br/>blackpoint · FLOAT<br/>whitepoint · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Clamp Image · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -117,15 +85,7 @@ flowchart LR
 
 工作流标识 `ColorMatchImage`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Color Match Image"]
-    A["images · IMAGE<br/>reference · IMAGE<br/>blur_type · COMBO<br/>blur_size · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Color Match Image · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -142,17 +102,7 @@ flowchart LR
 
 工作流标识 `ConvertNormals`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Convert Normals"]
-    A["normals · IMAGE<br/>input_mode · COMBO<br/>output_mode · COMBO<br/>scale_XY · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["optional_fill · IMAGE"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Convert Normals · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -171,15 +121,7 @@ flowchart LR
 
 工作流标识 `DepthToNormals`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Depth To Normals"]
-    A["depth · IMAGE<br/>scale · FLOAT<br/>output_mode · COMBO"] -->|必填| N
-    N -->|输出| Z["normals · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Depth To Normals · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -194,15 +136,7 @@ flowchart LR
 
 工作流标识 `DifferenceChecker`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Difference Checker"]
-    A["images1 · IMAGE<br/>images2 · IMAGE<br/>multiplier · FLOAT<br/>print_MAE · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Difference Checker · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -220,15 +154,7 @@ flowchart LR
 
 工作流标识 `EnhanceDetail`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Enhance Detail"]
-    A["images · IMAGE<br/>filter_radius · INT<br/>sigma · FLOAT<br/>denoise · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Enhance Detail · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,15 +171,7 @@ flowchart LR
 
 工作流标识 `ExposureAdjust`　·　菜单 `Image-Filters/image`
 
-```mermaid
-flowchart LR
-    N["Exposure Adjust"]
-    A["images · IMAGE<br/>stops · FLOAT<br/>input_mode · COMBO<br/>output_mode · COMBO<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Exposure Adjust · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

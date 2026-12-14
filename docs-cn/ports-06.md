@@ -1,4 +1,4 @@
-# ComfyUI-Image-Filters · 接线图册
+# Image Filters · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-05.md)　·　[下一页](ports-07.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `Hunyuan3Dv2LatentUpscaleBy`　·　菜单 `Image-Filters/latent`
 
-```mermaid
-flowchart LR
-    N["Upscale Hunyuan3Dv2 Latent By"]
-    A["samples · LATENT<br/>scale_by · FLOAT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Upscale Hunyuan3Dv2 Latent By · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `BlurMaskFast`　·　菜单 `Image-Filters/mask`
 
-```mermaid
-flowchart LR
-    N["Blur Mask (Fast)"]
-    A["masks · MASK<br/>radius_x · INT<br/>radius_y · INT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Blur Mask (Fast) · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -66,15 +50,7 @@ flowchart LR
 
 工作流标识 `DilateErodeMask`　·　菜单 `Image-Filters/mask`
 
-```mermaid
-flowchart LR
-    N["Dilate/Erode Mask"]
-    A["masks · MASK<br/>radius · INT<br/>shape · COMBO"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Dilate/Erode Mask · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -89,15 +65,7 @@ flowchart LR
 
 工作流标识 `MaskClean`　·　菜单 `Image-Filters/mask`
 
-```mermaid
-flowchart LR
-    N["Mask (Alpha) Clean"]
-    A["mask · MASK<br/>radius · INT<br/>fill_holes · INT<br/>white_threshold · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Mask (Alpha) Clean · 接线图](art/node-054.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -114,15 +82,7 @@ flowchart LR
 
 工作流标识 `PackVideoMask`　·　菜单 `Image-Filters/mask`
 
-```mermaid
-flowchart LR
-    N["Pack Video Mask"]
-    A["mask · MASK<br/>blend_mode · COMBO<br/>causal · BOOLEAN<br/>stride · INT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Pack Video Mask · 接线图](art/node-055.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,15 +98,7 @@ flowchart LR
 
 工作流标识 `CustomNoise`　·　菜单 `Image-Filters/sampling`
 
-```mermaid
-flowchart LR
-    N["CustomNoise"]
-    A["noise · LATENT"] -->|必填| N
-    N -->|输出| Z["NOISE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CustomNoise · 接线图](art/node-056.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -159,15 +111,7 @@ flowchart LR
 
 工作流标识 `LatentStats`　·　菜单 `Image-Filters/utils`
 
-```mermaid
-flowchart LR
-    N["Latent Stats"]
-    A["latent · LATENT"] -->|必填| N
-    N -->|输出| Z["stats · STRING<br/>c0_mean · FLOAT<br/>c1_mean · FLOAT<br/>c2_mean · FLOAT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Latent Stats · 接线图](art/node-057.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -186,15 +130,7 @@ flowchart LR
 
 工作流标识 `ModelTest`　·　菜单 `Image-Filters/utils`
 
-```mermaid
-flowchart LR
-    N["Model Test"]
-    A["model · MODEL<br/>code · STRING"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Model Test · 接线图](art/node-058.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -209,15 +145,7 @@ flowchart LR
 
 工作流标识 `PrintSigmas`　·　菜单 `Image-Filters/utils`
 
-```mermaid
-flowchart LR
-    N["Print Sigmas"]
-    A["sigmas · SIGMAS"] -->|必填| N
-    N -->|输出| Z["SIGMAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Print Sigmas · 接线图](art/node-059.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -232,15 +160,7 @@ flowchart LR
 
 工作流标识 `ShowSigmas`　·　菜单 `Image-Filters/utils`
 
-```mermaid
-flowchart LR
-    N["Show Sigmas"]
-    A["sigmas · SIGMAS"] -->|必填| N
-    N -->|输出| Z["SIGMAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Show Sigmas · 接线图](art/node-060.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# ComfyUI-Image-Filters · 接线图册
+# Image Filters · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-04.md)　·　[下一页](ports-06.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `JitterImage`　·　菜单 `Image-Filters/image/jitter`
 
-```mermaid
-flowchart LR
-    N["Jitter Image"]
-    A["images · IMAGE<br/>jitter_scale · FLOAT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Jitter Image · 接线图](art/node-041.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `UnJitterImage`　·　菜单 `Image-Filters/image/jitter`
 
-```mermaid
-flowchart LR
-    N["Un-Jitter Image"]
-    A["images · IMAGE<br/>jitter_scale · FLOAT<br/>oflow_align · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Un-Jitter Image · 接线图](art/node-042.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -66,15 +50,7 @@ flowchart LR
 
 工作流标识 `AdainLatent`　·　菜单 `Image-Filters/latent`
 
-```mermaid
-flowchart LR
-    N["AdaIN (Latent)"]
-    A["latents · LATENT<br/>reference · LATENT<br/>factor · FLOAT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![AdaIN (Latent) · 接线图](art/node-043.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -89,15 +65,7 @@ flowchart LR
 
 工作流标识 `AdainFilterLatent`　·　菜单 `Image-Filters/latent`
 
-```mermaid
-flowchart LR
-    N["AdaIN Filter (Latent)"]
-    A["latents · LATENT<br/>reference · LATENT<br/>filter_size · INT<br/>factor · FLOAT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![AdaIN Filter (Latent) · 接线图](art/node-044.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -113,15 +81,7 @@ flowchart LR
 
 工作流标识 `BatchNormalizeLatent`　·　菜单 `Image-Filters/latent`
 
-```mermaid
-flowchart LR
-    N["Batch Normalize (Latent)"]
-    A["latents · LATENT<br/>factor · FLOAT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Batch Normalize (Latent) · 接线图](art/node-045.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -135,15 +95,7 @@ flowchart LR
 
 工作流标识 `ClampOutliers`　·　菜单 `Image-Filters/latent`
 
-```mermaid
-flowchart LR
-    N["Clamp Outliers"]
-    A["latents · LATENT<br/>std_dev · FLOAT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Clamp Outliers · 接线图](art/node-046.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -157,15 +109,7 @@ flowchart LR
 
 工作流标识 `LatentNormalizeShuffle`　·　菜单 `Image-Filters/latent`
 
-```mermaid
-flowchart LR
-    N["LatentNormalizeShuffle"]
-    A["latents · LATENT<br/>flatten · INT<br/>normalize · BOOLEAN<br/>shuffle · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LatentNormalizeShuffle · 接线图](art/node-047.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -181,15 +125,7 @@ flowchart LR
 
 工作流标识 `OffsetLatentImage`　·　菜单 `Image-Filters/latent`
 
-```mermaid
-flowchart LR
-    N["Offset Latent Image"]
-    A["width · INT<br/>height · INT<br/>batch_size · INT<br/>offset_0 · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Offset Latent Image · 接线图](art/node-048.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -208,15 +144,7 @@ flowchart LR
 
 工作流标识 `RandnLikeLatent`　·　菜单 `Image-Filters/latent`
 
-```mermaid
-flowchart LR
-    N["RandnLikeLatent"]
-    A["latents · LATENT<br/>seed · INT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![RandnLikeLatent · 接线图](art/node-049.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -230,15 +158,7 @@ flowchart LR
 
 工作流标识 `SharpenFilterLatent`　·　菜单 `Image-Filters/latent`
 
-```mermaid
-flowchart LR
-    N["Sharpen Filter (Latent)"]
-    A["latents · LATENT<br/>filter_size · INT<br/>factor · FLOAT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Sharpen Filter (Latent) · 接线图](art/node-050.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
